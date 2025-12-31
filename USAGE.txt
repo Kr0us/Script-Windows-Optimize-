@@ -1,0 +1,31 @@
+
+---
+
+## 2️⃣ `USAGE.txt` (documentación formal)
+
+```txt
+SCRIPT DE LIMPIEZA Y OPTIMIZACIÓN BÁSICA DEL SISTEMA
+--------------------------------------------------
+
+Nombre del archivo: limpieza.py
+Lenguaje: Python
+Sistema operativo: Windows 10 / Windows 11
+
+Este script permite eliminar archivos temporales y caché generados por el sistema
+operativo y aplicaciones comunes, especialmente el navegador Brave.
+
+Su finalidad es liberar espacio en disco, mantener el sistema ordenado y
+automatizar tareas de mantenimiento básico sin afectar datos del usuario.
+
+Incluye un modo de simulación (dry-run) que permite visualizar qué elementos
+serán eliminados antes de ejecutar la limpieza real.
+
+Uso recomendado:
+- Ejecutar una vez al mes
+- Cerrar Brave antes de la limpieza real
+- Usar --days para una limpieza conservadora
+
+Ejemplos:
+python limpieza.py --dry-run
+python limpieza.py
+python limpieza.py --days 30
